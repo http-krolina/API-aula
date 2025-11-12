@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import {
+  SafeAreaView,
   View,
   Text,
   TextInput,
@@ -12,13 +13,13 @@ import {
   Alert,
 } from 'react-native';
 
-// --- Funções de Utilidade (Uteis.js) ---
 
 /**
- * Traduz gêneros comuns para português.
+
  * @param {string} genero 
  * @returns {string} 
  */
+
 function translateGenre(genero: string): string {
   const generoMap: Record<string, string> = {
     fiction: 'Ficção',
@@ -47,7 +48,6 @@ function translateGenre(genero: string): string {
 }
 
 /**
- * Formata dados (especialmente arrays) para exibição.
  * @param {string | string[] | number | null | undefined} data 
  * @returns {string} Os dados formatados.
  */
@@ -232,7 +232,7 @@ const BookSearch = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f8f8f8',
+    backgroundColor: '#FAFECC',
     paddingTop: 10,
   },
   searchForm: {
@@ -249,7 +249,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     borderRadius: 5,
     marginRight: 10,
-    backgroundColor: '#fff',
+    backgroundColor: '#C09CD9',
   },
   infoContainer: {
     alignItems: 'center',
